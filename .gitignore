@@ -1,0 +1,21 @@
+# Activos pesados: van a las releases, no a git
+_dist/
+*.onnx
+*.zip
+
+# Archivos personales y sensibles
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+agents.md
+claude.md
+gemini.md
+.claude/
+.agents/
+.gemini/
+CLAUDE-SECURITY-*/
+.env
+.env.*
+*.key
+*.pem
