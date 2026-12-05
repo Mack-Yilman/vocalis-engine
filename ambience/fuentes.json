@@ -1,0 +1,534 @@
+{
+  "version": "ambience-2026.12",
+  "ambientes": {
+    "lluvia": {
+      "nombre": {
+        "es": "Lluvia",
+        "en": "Rain"
+      },
+      "titulo": "Rain",
+      "autor": "alex36917 (edición: Porrumentzio, proyecto Blanket)",
+      "licencia": "CC BY 4.0",
+      "pagina": "https://freesound.org/people/alex36917/sounds/524605/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/rain.ogg"
+    },
+    "tormenta": {
+      "nombre": {
+        "es": "Tormenta",
+        "en": "Storm"
+      },
+      "titulo": "Storm",
+      "autor": "Digifish music (edición: Porrumentzio, proyecto Blanket)",
+      "licencia": "CC BY 4.0",
+      "pagina": "https://freesound.org/people/digifishmusic/sounds/41739/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/storm.ogg"
+    },
+    "hoguera": {
+      "nombre": {
+        "es": "Hoguera",
+        "en": "Campfire"
+      },
+      "titulo": "Campfire 02",
+      "autor": "HECKFRICKER",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/HECKFRICKER/sounds/729396/",
+      "url": "https://cdn.freesound.org/previews/729/729396_12863902-hq.mp3",
+      "inicio_s": 20
+    },
+    "viento": {
+      "nombre": {
+        "es": "Viento",
+        "en": "Wind"
+      },
+      "titulo": "Wind",
+      "autor": "felix.blume (edición: Porrumentzio, proyecto Blanket)",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/felix.blume/sounds/217506/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/wind.ogg"
+    },
+    "arroyo": {
+      "nombre": {
+        "es": "Arroyo",
+        "en": "Stream"
+      },
+      "titulo": "Stream",
+      "autor": "gluckose",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/gluckose/sounds/333987/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/stream.ogg"
+    },
+    "bosque": {
+      "nombre": {
+        "es": "Bosque (pájaros)",
+        "en": "Forest (birds)"
+      },
+      "titulo": "Birds",
+      "autor": "kvgarlic (edición: Porrumentzio, proyecto Blanket)",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/kvgarlic/sounds/156826/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/birds.ogg"
+    },
+    "noche": {
+      "nombre": {
+        "es": "Noche de verano",
+        "en": "Summer night"
+      },
+      "titulo": "Crickets Chirping At Night",
+      "autor": "Lisa Redfern",
+      "licencia": "Dominio público",
+      "pagina": "https://soundbible.com/2083-Crickets-Chirping-At-Night.html",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/summer-night.ogg"
+    },
+    "olas": {
+      "nombre": {
+        "es": "Olas",
+        "en": "Waves"
+      },
+      "titulo": "Waves",
+      "autor": "Luftrum (edición: Porrumentzio, proyecto Blanket)",
+      "licencia": "CC BY 4.0",
+      "pagina": "https://freesound.org/people/Luftrum/sounds/48412/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/waves.ogg"
+    },
+    "chimenea": {
+      "nombre": {
+        "es": "Chimenea",
+        "en": "Fireplace"
+      },
+      "titulo": "Fire crackles in the fireplace",
+      "autor": "pater.marek.op",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/pater.marek.op/sounds/545637/",
+      "url": "https://cdn.freesound.org/previews/545/545637_7572114-hq.mp3",
+      "inicio_s": 20
+    },
+    "cueva": {
+      "nombre": {
+        "es": "Cueva",
+        "en": "Cave"
+      },
+      "titulo": "Dark Dungeon Ambience",
+      "autor": "Kinoton",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/Kinoton/sounds/516566/",
+      "url": "https://cdn.freesound.org/previews/516/516566_2247456-hq.mp3",
+      "inicio_s": 10
+    },
+    "taberna": {
+      "nombre": {
+        "es": "Taberna",
+        "en": "Tavern"
+      },
+      "titulo": "background_chatter_tavern.wav",
+      "autor": "dazzamoo",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/dazzamoo/sounds/651364/",
+      "url": "https://cdn.freesound.org/previews/651/651364_4219647-hq.mp3"
+    },
+    "batalla": {
+      "nombre": {
+        "es": "Batalla lejana",
+        "en": "Distant battle"
+      },
+      "titulo": "Ambient battle noise: swords and shouting",
+      "autor": "pfranzen",
+      "licencia": "CC BY 4.0",
+      "pagina": "https://freesound.org/people/pfranzen/sounds/192072/",
+      "url": "https://cdn.freesound.org/previews/192/192072_3482490-hq.mp3",
+      "inicio_s": 30
+    },
+    "arcano": {
+      "nombre": {
+        "es": "Santuario arcano",
+        "en": "Arcane sanctuary"
+      },
+      "titulo": "Frozen Life – Shimmering Brushed Bells over a Deep Ambient Drone",
+      "autor": "bassimat",
+      "licencia": "CC0 1.0",
+      "pagina": "https://freesound.org/people/bassimat/sounds/868170/",
+      "url": "https://cdn.freesound.org/previews/868/868170_15636277-hq.mp3",
+      "inicio_s": 20
+    },
+    "cafeteria": {
+      "nombre": {
+        "es": "Cafetería",
+        "en": "Coffee shop"
+      },
+      "titulo": "Restaurant Ambiance",
+      "autor": "stephan",
+      "licencia": "Dominio público",
+      "pagina": "https://soundbible.com/1664-Restaurant-Ambiance.html",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/coffee-shop.ogg"
+    },
+    "ciudad": {
+      "nombre": {
+        "es": "Ciudad",
+        "en": "City"
+      },
+      "titulo": "City",
+      "autor": "gezortenplotz (edición: Porrumentzio, proyecto Blanket)",
+      "licencia": "CC BY 3.0",
+      "pagina": "https://freesound.org/people/gezortenplotz/sounds/44796/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/city.ogg"
+    },
+    "tren": {
+      "nombre": {
+        "es": "Tren",
+        "en": "Train"
+      },
+      "titulo": "Train",
+      "autor": "SDLx",
+      "licencia": "CC BY 3.0",
+      "pagina": "https://freesound.org/people/SDLx/sounds/259988/",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/train.ogg"
+    }
+  },
+  "musica": {
+    "epica": {
+      "nombre": {
+        "es": "Épica",
+        "en": "Epic"
+      },
+      "temas": [
+        {
+          "titulo": "Shoulders of Giants",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/shoulders-of-giants/",
+          "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/09/ShouldersOfGiants.mp3"
+        },
+        {
+          "titulo": "Into the Wilds",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/into-the-wilds/",
+          "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/11/IntoTheWilds.mp3"
+        }
+      ]
+    },
+    "elfica": {
+      "nombre": {
+        "es": "Élfica / celta",
+        "en": "Elven / Celtic"
+      },
+      "temas": [
+        {
+          "titulo": "Awakening",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/awakening/",
+          "url": "http://www.scottbuckley.com.au/wp-content/audio/sb_awakening.mp3"
+        },
+        {
+          "titulo": "Achaidh Cheide",
+          "autor": "Kevin MacLeod (incompetech.com)",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://incompetech.com/music/royalty-free/music.html",
+          "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achaidh%20Cheide.mp3"
+        }
+      ]
+    },
+    "mistica": {
+      "nombre": {
+        "es": "Mística / rúnica",
+        "en": "Mystic / runic"
+      },
+      "temas": [
+        {
+          "titulo": "Memories of Stone",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/memories-of-stone/",
+          "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/02/MemoriesOfStone.mp3"
+        },
+        {
+          "titulo": "Incantation",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/incantation/",
+          "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/09/Incantation.mp3"
+        }
+      ]
+    },
+    "taberna": {
+      "nombre": {
+        "es": "Taberna medieval",
+        "en": "Medieval tavern"
+      },
+      "temas": [
+        {
+          "titulo": "Master of the Feast",
+          "autor": "Kevin MacLeod (incompetech.com)",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://incompetech.com/music/royalty-free/music.html",
+          "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Master%20of%20the%20Feast.mp3"
+        },
+        {
+          "titulo": "Folk Round",
+          "autor": "Kevin MacLeod (incompetech.com)",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://incompetech.com/music/royalty-free/music.html",
+          "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Folk%20Round.mp3"
+        }
+      ]
+    },
+    "calma": {
+      "nombre": {
+        "es": "Calma (piano)",
+        "en": "Calm (piano)"
+      },
+      "temas": [
+        {
+          "titulo": "First Snow",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/first-snow/",
+          "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/12/FirstSnow.mp3"
+        },
+        {
+          "titulo": "Solace",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/solace/",
+          "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/05/sb_solace.mp3"
+        },
+        {
+          "titulo": "Life Is",
+          "autor": "Scott Buckley",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://www.scottbuckley.com.au/library/life-is/",
+          "url": "http://www.scottbuckley.com.au/library/wp-content/uploads/2017/10/sb_lifeis.mp3"
+        },
+        {
+          "titulo": "Meditation Impromptu 02",
+          "autor": "Kevin MacLeod (incompetech.com)",
+          "licencia": "CC BY 4.0",
+          "pagina": "https://incompetech.com/music/royalty-free/music.html",
+          "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3"
+        }
+      ]
+    }
+  },
+  "escenas": [
+    {
+      "id": "lluvia",
+      "name": {
+        "es": "Lluvia",
+        "en": "Rain"
+      },
+      "ambience": "lluvia",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "tormenta",
+      "name": {
+        "es": "Tormenta",
+        "en": "Storm"
+      },
+      "ambience": "tormenta",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "hoguera",
+      "name": {
+        "es": "Hoguera",
+        "en": "Campfire"
+      },
+      "ambience": "hoguera",
+      "music": null,
+      "ambienceGain": 1.5,
+      "musicGain": 1
+    },
+    {
+      "id": "chimenea",
+      "name": {
+        "es": "Chimenea",
+        "en": "Fireplace"
+      },
+      "ambience": "chimenea",
+      "music": null,
+      "ambienceGain": 1.5,
+      "musicGain": 1
+    },
+    {
+      "id": "viento",
+      "name": {
+        "es": "Viento",
+        "en": "Wind"
+      },
+      "ambience": "viento",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "arroyo",
+      "name": {
+        "es": "Arroyo",
+        "en": "Stream"
+      },
+      "ambience": "arroyo",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "bosque",
+      "name": {
+        "es": "Bosque",
+        "en": "Forest"
+      },
+      "ambience": "bosque",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "noche",
+      "name": {
+        "es": "Noche de verano",
+        "en": "Summer night"
+      },
+      "ambience": "noche",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "olas",
+      "name": {
+        "es": "Olas",
+        "en": "Waves"
+      },
+      "ambience": "olas",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "bosque-elfico",
+      "name": {
+        "es": "Bosque élfico",
+        "en": "Elven forest"
+      },
+      "ambience": "bosque",
+      "music": "elfica",
+      "ambienceGain": 0.8,
+      "musicGain": 0.7
+    },
+    {
+      "id": "taberna",
+      "name": {
+        "es": "Taberna",
+        "en": "Tavern"
+      },
+      "ambience": "taberna",
+      "music": "taberna",
+      "ambienceGain": 0.8,
+      "musicGain": 0.6
+    },
+    {
+      "id": "batalla",
+      "name": {
+        "es": "Batalla épica",
+        "en": "Epic battle"
+      },
+      "ambience": "batalla",
+      "music": "epica",
+      "ambienceGain": 0.6,
+      "musicGain": 0.8
+    },
+    {
+      "id": "cueva",
+      "name": {
+        "es": "Cueva mística",
+        "en": "Mystic cave"
+      },
+      "ambience": "cueva",
+      "music": "mistica",
+      "ambienceGain": 0.9,
+      "musicGain": 0.6
+    },
+    {
+      "id": "arcano",
+      "name": {
+        "es": "Santuario arcano",
+        "en": "Arcane sanctuary"
+      },
+      "ambience": "arcano",
+      "music": "mistica",
+      "ambienceGain": 0.8,
+      "musicGain": 0.5
+    },
+    {
+      "id": "epica",
+      "name": {
+        "es": "Solo música épica",
+        "en": "Epic music only"
+      },
+      "ambience": null,
+      "music": "epica",
+      "ambienceGain": 1,
+      "musicGain": 0.8
+    },
+    {
+      "id": "cafeteria",
+      "name": {
+        "es": "Cafetería",
+        "en": "Coffee shop"
+      },
+      "ambience": "cafeteria",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "ciudad",
+      "name": {
+        "es": "Ciudad",
+        "en": "City"
+      },
+      "ambience": "ciudad",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "tren",
+      "name": {
+        "es": "Tren",
+        "en": "Train"
+      },
+      "ambience": "tren",
+      "music": null,
+      "ambienceGain": 1,
+      "musicGain": 1
+    },
+    {
+      "id": "calma",
+      "name": {
+        "es": "Calma (piano)",
+        "en": "Calm (piano)"
+      },
+      "ambience": null,
+      "music": "calma",
+      "ambienceGain": 1,
+      "musicGain": 0.8
+    },
+    {
+      "id": "calma-arroyo",
+      "name": {
+        "es": "Calma junto al arroyo",
+        "en": "Calm by the stream"
+      },
+      "ambience": "arroyo",
+      "music": "calma",
+      "ambienceGain": 0.6,
+      "musicGain": 0.7
+    }
+  ]
+}

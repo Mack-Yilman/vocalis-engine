@@ -1,5 +1,7 @@
 # Activos pesados: van a las releases, no a git
 _dist/
+# Originales descargados a mano para armar el paquete de sonidos (van procesados en la release, no en git)
+_fuentes/
 *.onnx
 *.zip
 
