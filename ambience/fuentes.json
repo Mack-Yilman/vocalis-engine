@@ -1,5 +1,5 @@
 {
-  "version": "ambience-2026.12",
+  "version": "ambience-2026.12-2",
   "ambientes": {
     "lluvia": {
       "nombre": {
@@ -530,5 +530,417 @@
       "ambienceGain": 0.6,
       "musicGain": 0.7
     }
-  ]
+  ],
+  "efectos": {
+    "trueno": [
+      {
+        "titulo": "Thunder_close.wav",
+        "autor": "hantorio",
+        "licencia": "CC BY 3.0",
+        "pagina": "https://freesound.org/people/hantorio/sounds/121945/",
+        "url": "https://cdn.freesound.org/previews/121/121945_1835376-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "lluvia-empieza": [
+      {
+        "titulo": "Rain (Heavy)_From open window.wav",
+        "autor": "KaleidacousticsAudio",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/KaleidacousticsAudio/sounds/630424/",
+        "url": "https://cdn.freesound.org/previews/630/630424_13875907-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "viento-fuerte": [
+      {
+        "titulo": "20101121.wind.howl.furious.01.wav",
+        "autor": "dobroide",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/dobroide/sounds/109371/",
+        "url": "https://cdn.freesound.org/previews/109/109371_8043-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "ola-rompe": [
+      {
+        "titulo": "oceanwavescrushing.wav",
+        "autor": "Luftrum",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/Luftrum/sounds/48412/",
+        "url": "https://cdn.freesound.org/previews/48/48412_553671-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "espada-desenvaina": [
+      {
+        "titulo": "Draw sword#1.wav",
+        "autor": "fielastro",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/fielastro/sounds/423935/",
+        "url": "https://cdn.freesound.org/previews/423/423935_489021-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "choque-espadas": [
+      {
+        "titulo": "sword against sword.wav",
+        "autor": "Fenodyrie",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/Fenodyrie/sounds/568790/",
+        "url": "https://cdn.freesound.org/previews/568/568790_6371307-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "flecha": [
+      {
+        "titulo": "bow01.wav",
+        "autor": "Erdie",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/Erdie/sounds/65733/",
+        "url": "https://cdn.freesound.org/previews/65/65733_118241-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "escudo": [
+      {
+        "titulo": "Shield Hit 1",
+        "autor": "CTCollab",
+        "licencia": "CC BY 3.0",
+        "pagina": "https://freesound.org/people/CTCollab/sounds/223630/",
+        "url": "https://cdn.freesound.org/previews/223/223630_4155481-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "explosion": [
+      {
+        "titulo": "Explosion.mp3",
+        "autor": "WaveAdventurer",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/WaveAdventurer/sounds/93741/",
+        "url": "https://cdn.freesound.org/previews/93/93741_1143716-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "grito-guerra": [
+      {
+        "titulo": "epic crowd screaming.wav",
+        "autor": "JavierSerrat",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/JavierSerrat/sounds/435530/",
+        "url": "https://cdn.freesound.org/previews/435/435530_3518208-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "galope": [
+      {
+        "titulo": "R13-27-Horse Gallops and Stops on Stone.wav",
+        "autor": "craigsmith",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/craigsmith/sounds/479699/",
+        "url": "https://cdn.freesound.org/previews/479/479699_2524442-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "relincho": [
+      {
+        "titulo": "Horse Whinny 1.wav",
+        "autor": "GoodListener",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/GoodListener/sounds/322445/",
+        "url": "https://cdn.freesound.org/previews/322/322445_5033007-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "rugido": [
+      {
+        "titulo": "Dino Hiss Dragon Roar",
+        "autor": "999999990",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/999999990/sounds/320345/",
+        "url": "https://cdn.freesound.org/previews/320/320345_5286377-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "aullido": [
+      {
+        "titulo": "Wolf Howl",
+        "autor": "EminYILDIRIM",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/EminYILDIRIM/sounds/571599/",
+        "url": "https://cdn.freesound.org/previews/571/571599_10912485-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "cuervo": [
+      {
+        "titulo": "Crow Call, Single, A.wav",
+        "autor": "InspectorJ",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/InspectorJ/sounds/418262/",
+        "url": "https://cdn.freesound.org/previews/418/418262_5121236-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "grunido": [
+      {
+        "titulo": "Monster Growl and Roar",
+        "autor": "nothayama",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/nothayama/sounds/319368/",
+        "url": "https://cdn.freesound.org/previews/319/319368_2252521-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "siseo": [
+      {
+        "titulo": "hissing_gas - zischendes gas.wav",
+        "autor": "Taberius",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/Taberius/sounds/327534/",
+        "url": "https://cdn.freesound.org/previews/327/327534_2968631-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "aleteo": [
+      {
+        "titulo": "Dragon Wing Flap",
+        "autor": "EminYILDIRIM",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/EminYILDIRIM/sounds/571563/",
+        "url": "https://cdn.freesound.org/previews/571/571563_10912485-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "puerta-golpe": [
+      {
+        "titulo": "Door Knock 1",
+        "autor": "blou27",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/blou27/sounds/841281/",
+        "url": "https://cdn.freesound.org/previews/841/841281_14682985-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "puerta-cruje": [
+      {
+        "titulo": "Door Creeking open hinge rusty.wav",
+        "autor": "MattRuthSound",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/MattRuthSound/sounds/381963/",
+        "url": "https://cdn.freesound.org/previews/381/381963_7107243-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "portazo": [
+      {
+        "titulo": "Door slamming hard",
+        "autor": "NachtmahrTV",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/NachtmahrTV/sounds/571797/",
+        "url": "https://cdn.freesound.org/previews/571/571797_5620304-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "cadenas": [
+      {
+        "titulo": "CHAINHndl_Chain Metal Rattle 02_KVV AUDIO_FREE",
+        "autor": "KVV_Audio",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/KVV_Audio/sounds/798148/",
+        "url": "https://cdn.freesound.org/previews/798/798148_12846320-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "campana": [
+      {
+        "titulo": "Church Bell sound.wav",
+        "autor": "Thejack288",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/Thejack288/sounds/153580/",
+        "url": "https://cdn.freesound.org/previews/153/153580_2583807-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "cerradura": [
+      {
+        "titulo": "heavy old keys working on door lock.wav",
+        "autor": "bulbastre",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/bulbastre/sounds/126914/",
+        "url": "https://cdn.freesound.org/previews/126/126914_149596-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "cristal-rompe": [
+      {
+        "titulo": "Glass Break - Medium Jar",
+        "autor": "RoganMcDougald",
+        "licencia": "CC BY 3.0",
+        "pagina": "https://freesound.org/people/RoganMcDougald/sounds/260434/",
+        "url": "https://cdn.freesound.org/previews/260/260434_4855185-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "hechizo": [
+      {
+        "titulo": "Soft Magic Spell Cast Whoosh (Fantasy RPG)",
+        "autor": "Assetsmith",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/Assetsmith/sounds/876167/",
+        "url": "https://cdn.freesound.org/previews/876/876167_19429311-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "portal": [
+      {
+        "titulo": "Magical portal open",
+        "autor": "alanmcki",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/alanmcki/sounds/401324/",
+        "url": "https://cdn.freesound.org/previews/401/401324_5564376-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "oscuridad": [
+      {
+        "titulo": "Creepy Whoosh Subtle",
+        "autor": "SoundEffectsForAll",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/SoundEffectsForAll/sounds/840812/",
+        "url": "https://cdn.freesound.org/previews/840/840812_17848526-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "fuego-enciende": [
+      {
+        "titulo": "Fireball Cast 1",
+        "autor": "LiamG_SFX",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/LiamG_SFX/sounds/334234/",
+        "url": "https://cdn.freesound.org/previews/334/334234_5514134-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "grito": [
+      {
+        "titulo": "Girl_Scream.wav",
+        "autor": "tcrocker68",
+        "licencia": "CC0",
+        "pagina": "https://freesound.org/people/tcrocker68/sounds/235592/",
+        "url": "https://cdn.freesound.org/previews/235/235592_3396115-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "risa-malvada": [
+      {
+        "titulo": "EVIL LAUGH.wav",
+        "autor": "xtrgamr",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/xtrgamr/sounds/252785/",
+        "url": "https://cdn.freesound.org/previews/252/252785_4157918-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "multitud": [
+      {
+        "titulo": "Crowd cheer",
+        "autor": "day-garwood",
+        "licencia": "CC BY 3.0",
+        "pagina": "https://freesound.org/people/day-garwood/sounds/613044/",
+        "url": "https://cdn.freesound.org/previews/613/613044_13567599-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "latido": [
+      {
+        "titulo": "Heartbeat, tense",
+        "autor": "WoodBetweenStudio",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/WoodBetweenStudio/sounds/879917/",
+        "url": "https://cdn.freesound.org/previews/879/879917_19573570-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "chapoteo": [
+      {
+        "titulo": "Water Splash.wav",
+        "autor": "Yin_Yang_Jake007",
+        "licencia": "CC BY 3.0",
+        "pagina": "https://freesound.org/people/Yin_Yang_Jake007/sounds/406087/",
+        "url": "https://cdn.freesound.org/previews/406/406087_7919598-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "reloj": [
+      {
+        "titulo": "grandfather_clock_ticking_60_seconds.wav",
+        "autor": "joedeshon",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/joedeshon/sounds/127108/",
+        "url": "https://cdn.freesound.org/previews/127/127108_1218676-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "disparo": [
+      {
+        "titulo": "Pistol Shot 1",
+        "autor": "TB0Y298",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/TB0Y298/sounds/718174/",
+        "url": "https://cdn.freesound.org/previews/718/718174_3228185-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "cuerno-guerra": [
+      {
+        "titulo": "Battle Horn",
+        "autor": "Porphyr",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/Porphyr/sounds/188815/",
+        "url": "https://cdn.freesound.org/previews/188/188815_3464493-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "tambores-guerra": [
+      {
+        "titulo": "collab-2 war drums 95 bpm.wav",
+        "autor": "Bliss",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/Bliss/sounds/173318/",
+        "url": "https://cdn.freesound.org/previews/173/173318_18300-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "derrumbe": [
+      {
+        "titulo": "Rocks - Crumbling / Falling - Designed Rocks",
+        "autor": "GregorQuendel",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/GregorQuendel/sounds/555048/",
+        "url": "https://cdn.freesound.org/previews/555/555048_8432823-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "golpe": [
+      {
+        "titulo": "FIGHTPunch_VI Punch Full Impact_04_Metal Ring Out",
+        "autor": "Riley_Garinger",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/Riley_Garinger/sounds/726620/",
+        "url": "https://cdn.freesound.org/previews/726/726620_15172097-hq.mp3",
+        "inicio_s": 0
+      }
+    ],
+    "golpe-orquestal": [
+      {
+        "titulo": "Cinematic impact 01.wav",
+        "autor": "draganov89",
+        "licencia": "CC BY 4.0",
+        "pagina": "https://freesound.org/people/draganov89/sounds/241944/",
+        "url": "https://cdn.freesound.org/previews/241/241944_4409240-hq.mp3",
+        "inicio_s": 0
+      }
+    ]
+  }
 }
