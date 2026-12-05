@@ -12,8 +12,19 @@ You do not need to download anything from this repository: use `vocalis-setup.cm
 |---|---|---|
 | `engine-2023.11.14-2` | `piper_windows_amd64.zip` and its source code | [rhasspy/piper](https://github.com/rhasspy/piper) (archived) |
 | `voices-b4e358ff` | Sharvard (es_ES) and LJSpeech (en_US), medium quality | [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices) |
+| `ambience-2026.12` | Optional background sounds for Vocalis TTS 1.6.0+: 16 ambiences and 12 music tracks, 20 scenes | Blanket, Freesound, Scott Buckley, Kevin MacLeod (see its `CREDITS.md`) |
 
 A published release is never replaced: a new version gets a new tag.
+
+### Background sounds (`ambience-*`)
+
+Unlike the engine and voices, this pack is **processed** (it is the only release here that is not an identical copy): each
+sound is loudness-normalized to −20 LUFS, long ambiences are cut into seamless 50 s loops, and everything is encoded as
+Opus. Every file keeps the license of its original work (CC0, CC BY 3.0/4.0 or public domain); `CREDITS.md` inside the
+pack lists author, source and changes for each one, as CC BY requires.
+
+It is built reproducibly with `node ambience/armar.mjs` (needs `ffmpeg`) from [`ambience/fuentes.json`](ambience/fuentes.json),
+which pins every source URL (Blanket at a fixed commit). The output goes to `_dist/` and is not committed.
 
 ## Licenses and attribution
 
